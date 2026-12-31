@@ -3,6 +3,8 @@
 The project website for ReLift, including video results and interactive 3D
 tracking demos.
 
+**Accepted at ICLR 2027.**
+
 **Paper authors:** Assaf Singer, Maroun Khriesh, Noam Rotstein, Yoni Kasten,
 and Or Litany. Assaf and Maroun contributed equally.
 

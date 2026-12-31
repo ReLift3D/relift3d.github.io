@@ -170,8 +170,9 @@ a.publication-resource:hover {
 }
 
 .publication-venue {
-    color: #555;
+    color: #a63827;
     width: fit-content;
+    margin: 0 auto 1.5rem;
     font-weight: bold;
 }
 
